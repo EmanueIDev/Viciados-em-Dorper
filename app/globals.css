@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Paleta do sistema Dorper */
+@theme {
+  --color-dorper-black: #121212;
+  --color-dorper-cream: #f7f7f5;
+  --color-dorper-green: #228b22;
+  --color-dorper-red: #dc2626;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --dorper-page-bg: #f7f7f5;
+  --dorper-page-text: #121212;
+}
+
+html.dark {
+  --dorper-page-bg: #09090b;
+  --dorper-page-text: #f7f7f5;
+}
+
+@layer base {
+  body {
+    background: var(--dorper-page-bg);
+    color: var(--dorper-page-text);
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  label,
+  button {
+    font-weight: 500;
+  }
+}

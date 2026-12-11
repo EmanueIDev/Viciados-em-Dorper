@@ -1,0 +1,145 @@
+{
+  "ovelhas": [
+    {
+      "id": "OV-001",
+      "usuarioId": "USR-001",
+      "brinco": "OV-001",
+      "nome": "Tavin",
+      "raca": "Lacaune",
+      "idade": 3,
+      "status": true,
+      "peso": 68,
+      "producao": 82,
+      "vacinas": []
+    },
+    {
+      "id": "OV-002",
+      "usuarioId": "USR-001",
+      "brinco": "OV-002",
+      "nome": "Lua",
+      "raca": "East Freisian",
+      "idade": 2,
+      "status": true,
+      "peso": 64,
+      "producao": 76,
+      "vacinas": [
+        {
+          "nome": "Vacina para raiva",
+          "data": "2026-09-19T16:44:44.359Z"
+        }
+      ]
+    },
+    {
+      "id": "OV-003",
+      "usuarioId": "USR-001",
+      "brinco": "OV-003",
+      "nome": "Aurora",
+      "raca": "Bergamácia",
+      "idade": 4,
+      "status": true,
+      "peso": 72,
+      "producao": 69,
+      "vacinas": []
+    },
+    {
+      "id": "OV-004",
+      "usuarioId": "USR-001",
+      "brinco": "OV-004",
+      "nome": "Mel",
+      "raca": "Lacaune",
+      "idade": 5,
+      "status": true,
+      "peso": 70,
+      "producao": 74,
+      "vacinas": []
+    },
+    {
+      "id": "OV-005",
+      "usuarioId": "USR-001",
+      "brinco": "OV-005",
+      "nome": "Minguada",
+      "raca": "Black Belly",
+      "idade": 1,
+      "status": true,
+      "peso": 50,
+      "producao": 20,
+      "vacinas": []
+    },
+    {
+      "id": "OV-009",
+      "usuarioId": "USR-001",
+      "brinco": "OV-009",
+      "nome": "Plínia",
+      "raca": "Dorper",
+      "idade": 2,
+      "status": true,
+      "peso": 23,
+      "producao": 23,
+      "vacinas": []
+    },
+    {
+      "id": "OV-000",
+      "usuarioId": "USR-001",
+      "brinco": "OV-000",
+      "nome": "Jurandir",
+      "raca": "Dorper",
+      "idade": 30,
+      "status": false,
+      "peso": 130,
+      "producao": 2,
+      "vacinas": [
+        {
+          "nome": "Vacina para raiva",
+          "data": "2026-11-13T00:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "uBxFALWlQUc",
+      "usuarioId": "USR-001",
+      "brinco": "OV-141",
+      "nome": "TESTE",
+      "raca": "Dorper",
+      "idade": 8,
+      "peso": 12,
+      "producao": 11.7,
+      "status": true,
+      "vacinas": []
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "USR-001",
+      "nome": "Emanuel Dev",
+      "email": "emanuel@dorper.com",
+      "senha": "123456",
+      "cargo": "Criador & Gestor",
+      "criadoEm": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": "USR-002",
+      "nome": "Produtor Dorper",
+      "email": "admin@dorper.com",
+      "senha": "123456",
+      "cargo": "Administrador",
+      "criadoEm": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": "USR-1794578187332",
+      "nome": "roberval",
+      "email": "roberval@gmail.com",
+      "senha": "123456",
+      "cargo": "Criador & Gestor",
+      "criadoEm": "2026-11-13T13:56:27.332Z"
+    },
+    {
+      "id": "USR-1796994088980",
+      "nome": "Kelvin",
+      "email": "joaozinhogamer123@gmail.com",
+      "senha": "123123",
+      "cargo": "Criador & Gestor",
+      "criadoEm": "2026-12-11T13:01:28.980Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
